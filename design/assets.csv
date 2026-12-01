@@ -1,0 +1,12 @@
+id,role,type,description,size/ratio,style line ref,source
+worker0,leader,SVG,teal hardhat worker,100x112,style-v1,authored-vector
+worker1-3,crew,SVG,varied workers,100x112,style-v1,authored-vector
+cone,hazard,SVG,orange warning cone,100x110,style-v1,authored-vector
+coffee,bonus,SVG,coffee cup,100x110,style-v1,authored-vector
+cover,launch and share,SVG,worker parade,1200x800,style-v1,authored-vector
+logo,header,SVG,original dasteam logo,85x37,brand,reference_media[0]
+audio,feedback and music,WebAudio,original synthesized arcade theme,112BPM,audio-v1,authored-synthesis
+cover-v2,splash and menu,WebP,cinematic worker crew cover,960x1440,cover-v2,generated-imagegen
+audio-v4,feedback and music,WebAudio,playful marimba bass pops coffee gulp comic crash and record fanfare,120BPM,audio-v4,authored-synthesis
+arcade-scenes,minigame scenery,Canvas,15 bespoke workshop scenes with dimensional equipment and shared teal amber materials,portrait,existing-brand,authored-canvas
+arcade-cover,splash and menu,WebP,reuse approved worker crew key art with TEAM ARCADE typography,960x1440,cover-v2,existing-approved
