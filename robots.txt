@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dasteam-team-schlange.higgsfield.app/sitemap.xml
